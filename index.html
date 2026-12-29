@@ -3,72 +3,72 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Vikram Dhanwani — Cloud Data Architect, Senior Data Engineer & Site Reliability Engineer specializing in Azure Databricks, Delta Lakehouse, Agentic AI, Argo CD, SRE, and Cloud FinOps.">
+    <meta name="description" content="Vikram Dhanwani — Cloud Data Architect, Senior Data Engineer & Site Reliability Engineer specializing in Azure Databricks, Delta Lakehouse, Real-Time Event Hubs Streaming, Agentic AI, Argo CD, SRE, and Cloud FinOps.">
     <title>Vikram Dhanwani | Cloud Data Architect, AI &amp; SRE</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
 
     <style>
         /* =========================================================
-           DESIGN TOKENS — EXECUTIVE DARK & LIGHT THEMES
+           DESIGN TOKENS — LOW-CONTRAST EDITORIAL DARK & LIGHT THEMES
         ========================================================= */
         :root {
-            --bg-base: #070b14;
-            --bg-elevated: #0d1424;
-            --bg-surface: rgba(17, 25, 44, 0.65);
-            --bg-surface-hover: rgba(24, 35, 60, 0.85);
-            --bg-subtle: rgba(148, 163, 184, 0.06);
+            --bg-base: #12161f;
+            --bg-elevated: #171c27;
+            --bg-surface: #191f2b;
+            --bg-surface-hover: #1f2634;
+            --bg-subtle: rgba(180, 196, 218, 0.055);
 
-            --border-hairline: rgba(148, 163, 184, 0.14);
-            --border-strong: rgba(56, 189, 248, 0.35);
+            --border-hairline: rgba(180, 196, 218, 0.11);
+            --border-strong: rgba(122, 168, 206, 0.28);
 
-            --text-primary: #f8fafc;
-            --text-secondary: #cbd5e1;
-            --text-muted: #94a3b8;
-            --text-faint: #64748b;
+            --text-primary: #d9e0ea;
+            --text-secondary: #b4bfce;
+            --text-muted: #8b97aa;
+            --text-faint: #6c788c;
 
-            --accent-primary: #38bdf8;
-            --accent-secondary: #818cf8;
-            --accent-emerald: #34d399;
-            --accent-amber: #fbbf24;
-            --accent-soft: rgba(56, 189, 248, 0.1);
+            --accent-primary: #7aa8ce;
+            --accent-secondary: #8d96c4;
+            --accent-emerald: #6ea894;
+            --accent-amber: #c2a673;
+            --accent-soft: rgba(122, 168, 206, 0.11);
+            --accent-soft-border: rgba(122, 168, 206, 0.22);
 
-            --nav-bg: rgba(7, 11, 20, 0.82);
-            --shadow-card: 0 12px 32px -12px rgba(0, 0, 0, 0.55);
-            --grid-line: rgba(148, 163, 184, 0.035);
+            --nav-bg: rgba(18, 22, 31, 0.88);
+            --shadow-card: 0 8px 24px -12px rgba(0, 0, 0, 0.35);
             --radius-sm: 6px;
-            --radius-md: 12px;
-            --radius-lg: 16px;
+            --radius-md: 11px;
+            --radius-lg: 14px;
             --radius-pill: 9999px;
-            --transition: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+            --transition: 0.22s cubic-bezier(0.4, 0, 0.2, 1);
         }
 
         [data-theme="light"] {
-            --bg-base: #f8fafc;
-            --bg-elevated: #ffffff;
-            --bg-surface: #ffffff;
-            --bg-surface-hover: #f1f5f9;
-            --bg-subtle: rgba(15, 23, 42, 0.04);
+            --bg-base: #f1f3f6;
+            --bg-elevated: #f8f9fb;
+            --bg-surface: #f8f9fb;
+            --bg-surface-hover: #eef1f5;
+            --bg-subtle: rgba(39, 49, 64, 0.045);
 
-            --border-hairline: rgba(15, 23, 42, 0.1);
-            --border-strong: rgba(2, 132, 199, 0.35);
+            --border-hairline: rgba(39, 49, 64, 0.1);
+            --border-strong: rgba(62, 111, 152, 0.28);
 
-            --text-primary: #0f172a;
-            --text-secondary: #334155;
-            --text-muted: #475569;
-            --text-faint: #64748b;
+            --text-primary: #273140;
+            --text-secondary: #434f61;
+            --text-muted: #5f6c80;
+            --text-faint: #798699;
 
-            --accent-primary: #0284c7;
-            --accent-secondary: #4f46e5;
-            --accent-emerald: #059669;
-            --accent-amber: #d97706;
-            --accent-soft: rgba(2, 132, 199, 0.08);
+            --accent-primary: #3e6f98;
+            --accent-secondary: #5c6496;
+            --accent-emerald: #3f7a66;
+            --accent-amber: #967843;
+            --accent-soft: rgba(62, 111, 152, 0.09);
+            --accent-soft-border: rgba(62, 111, 152, 0.2);
 
-            --nav-bg: rgba(248, 250, 252, 0.88);
-            --shadow-card: 0 8px 24px -8px rgba(15, 23, 42, 0.08);
-            --grid-line: rgba(15, 23, 42, 0.035);
+            --nav-bg: rgba(241, 243, 246, 0.9);
+            --shadow-card: 0 6px 20px -10px rgba(39, 49, 64, 0.08);
         }
 
         /* =========================================================
@@ -82,51 +82,23 @@
 
         html {
             scroll-behavior: smooth;
-            scroll-padding-top: 88px;
+            scroll-padding-top: 80px;
         }
 
         body {
             background-color: var(--bg-base);
             color: var(--text-primary);
             font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-            line-height: 1.65;
+            line-height: 1.68;
             -webkit-font-smoothing: antialiased;
             -moz-osx-font-smoothing: grayscale;
             overflow-x: hidden;
             transition: background-color var(--transition), color var(--transition);
         }
 
-        .bg-canvas {
-            position: fixed;
-            inset: 0;
-            z-index: -2;
-            background-image:
-                linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
-                linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
-            background-size: 56px 56px;
-            mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 45%, transparent 100%);
-            pointer-events: none;
-        }
-
-        .bg-ambient {
-            position: fixed;
-            top: -180px;
-            left: 50%;
-            transform: translateX(-50%);
-            width: 960px;
-            height: 520px;
-            background: radial-gradient(ellipse at center, rgba(56, 189, 248, 0.11) 0%, rgba(129, 140, 248, 0.06) 45%, transparent 72%);
-            z-index: -1;
-            pointer-events: none;
-        }
-
-        [data-theme="light"] .bg-ambient {
-            background: radial-gradient(ellipse at center, rgba(2, 132, 199, 0.08) 0%, rgba(79, 70, 229, 0.04) 45%, transparent 72%);
-        }
-
         h1, h2, h3, h4 {
             font-family: 'Plus Jakarta Sans', sans-serif;
-            letter-spacing: -0.02em;
+            letter-spacing: -0.015em;
             color: var(--text-primary);
         }
 
@@ -141,7 +113,7 @@
 
         .container {
             width: 100%;
-            max-width: 1120px;
+            max-width: 1080px;
             margin: 0 auto;
             padding: 0 24px;
         }
@@ -154,8 +126,8 @@
             top: 0;
             z-index: 100;
             background: var(--nav-bg);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
             border-bottom: 1px solid var(--border-hairline);
             transition: background-color var(--transition), border-color var(--transition);
         }
@@ -164,32 +136,33 @@
             display: flex;
             align-items: center;
             justify-content: space-between;
-            height: 68px;
+            height: 60px;
             gap: 16px;
         }
 
         .brand {
             display: flex;
             align-items: center;
-            gap: 10px;
+            gap: 9px;
             font-family: 'Plus Jakarta Sans', sans-serif;
-            font-weight: 700;
-            font-size: 0.98rem;
-            letter-spacing: -0.01em;
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: var(--text-secondary);
         }
 
         .brand-mark {
-            width: 34px;
-            height: 34px;
-            border-radius: 9px;
-            background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
-            color: #ffffff;
+            width: 28px;
+            height: 28px;
+            border-radius: 7px;
+            background: var(--accent-soft);
+            border: 1px solid var(--accent-soft-border);
+            color: var(--accent-primary);
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            font-size: 0.85rem;
-            font-weight: 800;
-            letter-spacing: 0.02em;
+            font-size: 0.74rem;
+            font-weight: 700;
+            letter-spacing: 0.03em;
             flex-shrink: 0;
         }
 
@@ -201,16 +174,15 @@
         }
 
         .nav-links a {
-            font-size: 0.875rem;
+            font-size: 0.84rem;
             font-weight: 500;
             color: var(--text-muted);
-            padding: 7px 13px;
+            padding: 6px 12px;
             border-radius: var(--radius-pill);
             transition: color var(--transition), background-color var(--transition);
         }
 
-        .nav-links a:hover,
-        .nav-links a.active {
+        .nav-links a:hover {
             color: var(--text-primary);
             background: var(--bg-subtle);
         }
@@ -223,7 +195,7 @@
         .nav-actions {
             display: flex;
             align-items: center;
-            gap: 10px;
+            gap: 8px;
         }
 
         .icon-btn {
@@ -231,13 +203,13 @@
             align-items: center;
             justify-content: center;
             gap: 6px;
-            height: 36px;
+            height: 33px;
             padding: 0 12px;
             border-radius: var(--radius-pill);
             border: 1px solid var(--border-hairline);
             background: var(--bg-surface);
             color: var(--text-secondary);
-            font-size: 0.82rem;
+            font-size: 0.8rem;
             font-weight: 500;
             font-family: inherit;
             cursor: pointer;
@@ -251,142 +223,145 @@
         }
 
         .icon-btn svg {
-            width: 15px;
-            height: 15px;
+            width: 14px;
+            height: 14px;
             stroke: currentColor;
             fill: none;
-            stroke-width: 2;
+            stroke-width: 1.9;
             stroke-linecap: round;
             stroke-linejoin: round;
         }
 
         .btn-accent {
-            background: var(--text-primary);
-            color: var(--bg-base);
-            border-color: transparent;
+            background: var(--accent-soft);
+            color: var(--accent-primary);
+            border-color: var(--accent-soft-border);
             font-weight: 600;
         }
 
         .btn-accent:hover {
-            opacity: 0.9;
-            background: var(--text-primary);
-            color: var(--bg-base);
-            transform: translateY(-1px);
+            background: var(--bg-surface-hover);
+            border-color: var(--accent-primary);
+            color: var(--text-primary);
         }
 
         /* =========================================================
-           HERO SECTION
+           COMPACT, CONTENT-FORWARD HERO SECTION
         ========================================================= */
         .hero {
-            padding: 80px 0 64px;
+            padding: 44px 0 44px;
             border-bottom: 1px solid var(--border-hairline);
         }
 
         .hero-top {
             display: grid;
-            grid-template-columns: 1.45fr 1fr;
-            gap: 48px;
+            grid-template-columns: 1.55fr 1fr;
+            gap: 36px;
             align-items: start;
         }
 
-        .availability-pill {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            padding: 6px 14px;
-            border-radius: var(--radius-pill);
-            border: 1px solid var(--border-hairline);
-            background: var(--bg-surface);
-            color: var(--text-secondary);
-            font-size: 0.8rem;
-            font-weight: 500;
-            margin-bottom: 24px;
-        }
-
-        .status-dot {
-            width: 8px;
-            height: 8px;
-            border-radius: 50%;
-            background: var(--accent-emerald);
-            box-shadow: 0 0 0 3px rgba(52, 211, 153, 0.2);
+        /* Understated Identity Header */
+        .identity-bar {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: baseline;
+            gap: 8px 14px;
+            margin-bottom: 10px;
         }
 
         .hero h1 {
-            font-size: clamp(2.5rem, 5vw, 3.85rem);
-            font-weight: 800;
-            line-height: 1.08;
-            letter-spacing: -0.035em;
-            margin-bottom: 14px;
+            font-size: clamp(1.45rem, 2.2vw, 1.85rem);
+            font-weight: 600;
+            line-height: 1.2;
+            letter-spacing: -0.02em;
+            color: var(--text-secondary);
+        }
+
+        .identity-sep {
+            color: var(--text-faint);
+            font-size: 0.9rem;
         }
 
         .hero-role {
-            font-size: clamp(1.1rem, 2vw, 1.35rem);
+            font-size: 0.95rem;
             font-weight: 500;
             color: var(--accent-primary);
-            margin-bottom: 20px;
+        }
+
+        /* Content-Forward Core Focus Statement */
+        .hero-headline {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: clamp(1.2rem, 1.9vw, 1.48rem);
+            font-weight: 600;
+            line-height: 1.38;
+            color: var(--text-primary);
+            max-width: 640px;
+            margin-bottom: 14px;
         }
 
         .hero-summary {
-            font-size: 1.04rem;
+            font-size: 0.96rem;
             color: var(--text-muted);
-            max-width: 620px;
-            margin-bottom: 28px;
+            max-width: 640px;
+            margin-bottom: 22px;
+        }
+
+        .hero-summary strong {
+            color: var(--text-secondary);
+            font-weight: 600;
         }
 
         .hero-cta-row {
             display: flex;
             flex-wrap: wrap;
-            gap: 12px;
-            margin-bottom: 28px;
+            gap: 10px;
+            margin-bottom: 20px;
         }
 
-        .btn-primary-lg,
-        .btn-secondary-lg {
+        .btn-primary-sm,
+        .btn-secondary-sm {
             display: inline-flex;
             align-items: center;
-            gap: 9px;
-            padding: 12px 22px;
+            gap: 7px;
+            padding: 8px 16px;
             border-radius: var(--radius-pill);
-            font-size: 0.9rem;
-            font-weight: 600;
+            font-size: 0.84rem;
+            font-weight: 500;
             transition: all var(--transition);
             cursor: pointer;
         }
 
-        .btn-primary-lg {
-            background: var(--accent-primary);
-            color: #04101c;
-            border: 1px solid transparent;
+        .btn-primary-sm {
+            background: var(--accent-soft);
+            color: var(--accent-primary);
+            border: 1px solid var(--accent-soft-border);
+            font-weight: 600;
         }
 
-        [data-theme="light"] .btn-primary-lg {
-            color: #ffffff;
-        }
-
-        .btn-primary-lg:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 10px 24px -8px rgba(56, 189, 248, 0.45);
-        }
-
-        .btn-secondary-lg {
-            background: var(--bg-surface);
+        .btn-primary-sm:hover {
+            border-color: var(--accent-primary);
             color: var(--text-primary);
+        }
+
+        .btn-secondary-sm {
+            background: var(--bg-surface);
+            color: var(--text-secondary);
             border: 1px solid var(--border-hairline);
         }
 
-        .btn-secondary-lg:hover {
+        .btn-secondary-sm:hover {
             border-color: var(--border-strong);
+            color: var(--text-primary);
             background: var(--bg-surface-hover);
-            transform: translateY(-2px);
         }
 
-        .btn-primary-lg svg,
-        .btn-secondary-lg svg {
-            width: 16px;
-            height: 16px;
+        .btn-primary-sm svg,
+        .btn-secondary-sm svg {
+            width: 14px;
+            height: 14px;
             stroke: currentColor;
             fill: none;
-            stroke-width: 2;
+            stroke-width: 1.9;
             stroke-linecap: round;
             stroke-linejoin: round;
         }
@@ -394,42 +369,45 @@
         .hero-meta-strip {
             display: flex;
             flex-wrap: wrap;
-            gap: 18px;
-            font-size: 0.85rem;
-            color: var(--text-muted);
+            gap: 16px;
+            font-size: 0.82rem;
+            color: var(--text-faint);
         }
 
         .hero-meta-item {
             display: inline-flex;
             align-items: center;
             gap: 6px;
+            transition: color var(--transition);
+        }
+
+        a.hero-meta-item:hover {
+            color: var(--text-secondary);
         }
 
         .hero-meta-item svg {
-            width: 15px;
-            height: 15px;
+            width: 14px;
+            height: 14px;
             stroke: var(--text-faint);
             fill: none;
-            stroke-width: 1.9;
+            stroke-width: 1.8;
         }
 
         /* Executive Profile Card */
         .exec-snapshot {
             background: var(--bg-surface);
             border: 1px solid var(--border-hairline);
-            border-radius: var(--radius-lg);
-            padding: 26px;
-            box-shadow: var(--shadow-card);
-            backdrop-filter: blur(12px);
+            border-radius: var(--radius-md);
+            padding: 20px 22px;
         }
 
         .snapshot-label {
-            font-size: 0.72rem;
+            font-size: 0.7rem;
             text-transform: uppercase;
-            letter-spacing: 0.12em;
+            letter-spacing: 0.11em;
             color: var(--text-faint);
             font-weight: 600;
-            margin-bottom: 16px;
+            margin-bottom: 14px;
             display: flex;
             align-items: center;
             justify-content: space-between;
@@ -438,14 +416,14 @@
         .snapshot-list {
             list-style: none;
             display: grid;
-            gap: 14px;
+            gap: 12px;
         }
 
         .snapshot-item {
             display: flex;
             align-items: flex-start;
-            gap: 12px;
-            padding-bottom: 14px;
+            gap: 11px;
+            padding-bottom: 12px;
             border-bottom: 1px solid var(--border-hairline);
         }
 
@@ -455,67 +433,67 @@
         }
 
         .snapshot-icon {
-            width: 34px;
-            height: 34px;
-            border-radius: 8px;
-            background: var(--accent-soft);
+            width: 30px;
+            height: 30px;
+            border-radius: 7px;
+            background: var(--bg-subtle);
             color: var(--accent-primary);
             display: inline-flex;
             align-items: center;
             justify-content: center;
             flex-shrink: 0;
-            margin-top: 2px;
+            margin-top: 1px;
         }
 
         .snapshot-icon svg {
-            width: 17px;
-            height: 17px;
+            width: 15px;
+            height: 15px;
             stroke: currentColor;
             fill: none;
-            stroke-width: 2;
+            stroke-width: 1.8;
         }
 
         .snapshot-title {
-            font-size: 0.88rem;
+            font-size: 0.85rem;
             font-weight: 600;
             color: var(--text-primary);
             line-height: 1.3;
         }
 
         .snapshot-sub {
-            font-size: 0.8rem;
+            font-size: 0.78rem;
             color: var(--text-muted);
             margin-top: 2px;
         }
 
-        /* KPI Impact Strip */
+        /* KPI Impact Strip — High Content Visibility */
         .kpi-grid {
             display: grid;
             grid-template-columns: repeat(4, 1fr);
-            gap: 16px;
-            margin-top: 48px;
+            gap: 14px;
+            margin-top: 32px;
         }
 
         .kpi-card {
             background: var(--bg-surface);
             border: 1px solid var(--border-hairline);
             border-radius: var(--radius-md);
-            padding: 22px 20px;
-            transition: border-color var(--transition), transform var(--transition);
+            padding: 18px 18px;
+            transition: border-color var(--transition), background-color var(--transition);
         }
 
         .kpi-card:hover {
             border-color: var(--border-strong);
-            transform: translateY(-2px);
+            background: var(--bg-surface-hover);
         }
 
         .kpi-value {
             font-family: 'JetBrains Mono', monospace;
-            font-size: clamp(1.45rem, 2.2vw, 1.95rem);
+            font-size: clamp(1.3rem, 2vw, 1.65rem);
             font-weight: 600;
             color: var(--text-primary);
-            line-height: 1.2;
-            margin-bottom: 6px;
+            line-height: 1.25;
+            margin-bottom: 5px;
         }
 
         .kpi-value span {
@@ -531,14 +509,15 @@
 
         .kpi-note {
             font-size: 0.75rem;
-            color: var(--text-faint);
+            color: var(--text-muted);
+            line-height: 1.4;
         }
 
         /* =========================================================
            SECTION SCAFFOLDING
         ========================================================= */
         section.content-section {
-            padding: 80px 0;
+            padding: 58px 0;
             border-bottom: 1px solid var(--border-hairline);
         }
 
@@ -551,104 +530,45 @@
             align-items: flex-end;
             justify-content: space-between;
             gap: 20px;
-            margin-bottom: 44px;
+            margin-bottom: 32px;
             flex-wrap: wrap;
         }
 
         .section-kicker {
             font-family: 'JetBrains Mono', monospace;
-            font-size: 0.75rem;
+            font-size: 0.72rem;
             text-transform: uppercase;
-            letter-spacing: 0.14em;
+            letter-spacing: 0.12em;
             color: var(--accent-primary);
-            margin-bottom: 8px;
+            margin-bottom: 6px;
             display: block;
         }
 
         .section-title {
-            font-size: clamp(1.65rem, 3vw, 2.25rem);
+            font-size: clamp(1.35rem, 2.2vw, 1.75rem);
             font-weight: 700;
-            line-height: 1.2;
+            line-height: 1.25;
         }
 
         .section-desc {
             max-width: 480px;
-            font-size: 0.94rem;
+            font-size: 0.9rem;
             color: var(--text-muted);
         }
 
         /* =========================================================
-           ARCHITECTURAL PILLARS
-        ========================================================= */
-        .pillars-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 20px;
-        }
-
-        .pillar-card {
-            background: var(--bg-surface);
-            border: 1px solid var(--border-hairline);
-            border-radius: var(--radius-md);
-            padding: 26px;
-            transition: border-color var(--transition), background-color var(--transition);
-        }
-
-        .pillar-card:hover {
-            border-color: var(--border-strong);
-            background: var(--bg-surface-hover);
-        }
-
-        .pillar-head {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            margin-bottom: 12px;
-        }
-
-        .pillar-icon {
-            width: 38px;
-            height: 38px;
-            border-radius: 10px;
-            background: var(--accent-soft);
-            color: var(--accent-primary);
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            flex-shrink: 0;
-        }
-
-        .pillar-icon svg {
-            width: 18px;
-            height: 18px;
-            stroke: currentColor;
-            fill: none;
-            stroke-width: 2;
-        }
-
-        .pillar-card h3 {
-            font-size: 1.05rem;
-            font-weight: 700;
-        }
-
-        .pillar-card p {
-            font-size: 0.92rem;
-            color: var(--text-muted);
-        }
-
-        /* =========================================================
-           EXPERIENCE TIMELINE
+           EXPERIENCE TIMELINE — PRIMARY CONTENT FOCUS
         ========================================================= */
         .experience-list {
             display: grid;
-            gap: 24px;
+            gap: 22px;
         }
 
         .exp-card {
             background: var(--bg-surface);
             border: 1px solid var(--border-hairline);
             border-radius: var(--radius-lg);
-            padding: 30px 32px;
+            padding: 28px 30px;
             position: relative;
             transition: border-color var(--transition), box-shadow var(--transition);
         }
@@ -660,31 +580,32 @@
 
         .exp-card.featured {
             border-left: 3px solid var(--accent-primary);
+            background: var(--bg-elevated);
         }
 
         .exp-top {
             display: flex;
             justify-content: space-between;
             align-items: flex-start;
-            gap: 16px;
+            gap: 14px;
             flex-wrap: wrap;
-            padding-bottom: 18px;
+            padding-bottom: 16px;
             margin-bottom: 18px;
             border-bottom: 1px solid var(--border-hairline);
         }
 
         .exp-role {
-            font-size: 1.25rem;
+            font-size: 1.15rem;
             font-weight: 700;
             color: var(--text-primary);
-            margin-bottom: 4px;
+            margin-bottom: 3px;
         }
 
         .exp-org {
             display: flex;
             align-items: center;
-            gap: 10px;
-            font-size: 0.95rem;
+            gap: 9px;
+            font-size: 0.92rem;
             font-weight: 600;
             color: var(--accent-primary);
         }
@@ -692,16 +613,16 @@
         .exp-org-loc {
             font-weight: 400;
             color: var(--text-faint);
-            font-size: 0.85rem;
+            font-size: 0.83rem;
         }
 
         .exp-date {
             font-family: 'JetBrains Mono', monospace;
-            font-size: 0.8rem;
-            color: var(--text-secondary);
+            font-size: 0.78rem;
+            color: var(--text-muted);
             background: var(--bg-subtle);
             border: 1px solid var(--border-hairline);
-            padding: 5px 12px;
+            padding: 4px 11px;
             border-radius: var(--radius-pill);
             white-space: nowrap;
         }
@@ -709,13 +630,14 @@
         .exp-bullets {
             list-style: none;
             display: grid;
-            gap: 12px;
+            gap: 13px;
         }
 
         .exp-bullets li {
             position: relative;
-            padding-left: 20px;
-            font-size: 0.94rem;
+            padding-left: 18px;
+            font-size: 0.95rem;
+            line-height: 1.7;
             color: var(--text-secondary);
         }
 
@@ -724,13 +646,19 @@
             position: absolute;
             left: 0;
             top: 10px;
-            width: 6px;
-            height: 6px;
+            width: 5px;
+            height: 5px;
             border-radius: 50%;
             background: var(--accent-primary);
+            opacity: 0.85;
         }
 
         .bullet-lead {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        .exp-bullets strong {
             color: var(--text-primary);
             font-weight: 600;
         }
@@ -739,45 +667,105 @@
             color: var(--text-primary);
             font-weight: 600;
             background: var(--accent-soft);
+            border: 1px solid var(--accent-soft-border);
             padding: 1px 6px;
             border-radius: 4px;
             font-family: 'JetBrains Mono', monospace;
-            font-size: 0.86em;
+            font-size: 0.85em;
+            white-space: nowrap;
         }
 
         .exp-stack {
             display: flex;
             flex-wrap: wrap;
-            gap: 7px;
-            margin-top: 20px;
-            padding-top: 16px;
-            border-top: 1px dashed var(--border-hairline);
+            gap: 6px;
+            margin-top: 18px;
+            padding-top: 14px;
+            border-top: 1px solid var(--border-hairline);
         }
 
         .stack-chip {
             font-family: 'JetBrains Mono', monospace;
-            font-size: 0.74rem;
+            font-size: 0.73rem;
             color: var(--text-muted);
             background: var(--bg-subtle);
             border: 1px solid var(--border-hairline);
-            padding: 4px 10px;
+            padding: 3px 9px;
             border-radius: var(--radius-sm);
         }
 
         /* =========================================================
-           TECHNICAL ARCHITECTURE / SKILLS MATRIX
+           ARCHITECTURAL PILLARS & TECHNICAL STACK
         ========================================================= */
+        .pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+            margin-bottom: 28px;
+        }
+
+        .pillar-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-hairline);
+            border-radius: var(--radius-md);
+            padding: 22px 24px;
+            transition: border-color var(--transition), background-color var(--transition);
+        }
+
+        .pillar-card:hover {
+            border-color: var(--border-strong);
+            background: var(--bg-surface-hover);
+        }
+
+        .pillar-head {
+            display: flex;
+            align-items: center;
+            gap: 11px;
+            margin-bottom: 10px;
+        }
+
+        .pillar-icon {
+            width: 34px;
+            height: 34px;
+            border-radius: 8px;
+            background: var(--accent-soft);
+            color: var(--accent-primary);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .pillar-icon svg {
+            width: 16px;
+            height: 16px;
+            stroke: currentColor;
+            fill: none;
+            stroke-width: 1.9;
+        }
+
+        .pillar-card h3 {
+            font-size: 1rem;
+            font-weight: 600;
+        }
+
+        .pillar-card p {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            line-height: 1.65;
+        }
+
         .skills-grid {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
-            gap: 20px;
+            gap: 16px;
         }
 
         .skill-group {
             background: var(--bg-surface);
             border: 1px solid var(--border-hairline);
             border-radius: var(--radius-md);
-            padding: 26px;
+            padding: 22px 24px;
             transition: border-color var(--transition);
         }
 
@@ -789,39 +777,38 @@
             display: flex;
             align-items: center;
             justify-content: space-between;
-            margin-bottom: 16px;
+            margin-bottom: 14px;
         }
 
         .skill-group h3 {
-            font-size: 1.02rem;
-            font-weight: 700;
+            font-size: 0.98rem;
+            font-weight: 600;
         }
 
         .skill-count {
             font-family: 'JetBrains Mono', monospace;
-            font-size: 0.72rem;
+            font-size: 0.7rem;
             color: var(--text-faint);
         }
 
         .tag-cloud {
             display: flex;
             flex-wrap: wrap;
-            gap: 8px;
+            gap: 7px;
         }
 
         .skill-pill {
-            font-size: 0.82rem;
+            font-size: 0.81rem;
             font-weight: 500;
             color: var(--text-secondary);
             background: var(--bg-subtle);
             border: 1px solid var(--border-hairline);
-            padding: 6px 12px;
+            padding: 5px 11px;
             border-radius: var(--radius-sm);
-            transition: all var(--transition);
         }
 
         .skill-pill.core {
-            border-color: rgba(56, 189, 248, 0.3);
+            border-color: var(--accent-soft-border);
             background: var(--accent-soft);
             color: var(--text-primary);
         }
@@ -832,19 +819,19 @@
         .credentials-grid {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
-            gap: 20px;
+            gap: 16px;
         }
 
         .cred-card {
             background: var(--bg-surface);
             border: 1px solid var(--border-hairline);
             border-radius: var(--radius-md);
-            padding: 24px;
+            padding: 22px;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
-            gap: 14px;
-            transition: border-color var(--transition), transform var(--transition);
+            gap: 12px;
+            transition: border-color var(--transition);
         }
 
         .cred-card.wide {
@@ -853,7 +840,6 @@
 
         .cred-card:hover {
             border-color: var(--border-strong);
-            transform: translateY(-2px);
         }
 
         .cred-badge {
@@ -861,11 +847,11 @@
             align-items: center;
             gap: 6px;
             font-family: 'JetBrains Mono', monospace;
-            font-size: 0.72rem;
+            font-size: 0.7rem;
             text-transform: uppercase;
             letter-spacing: 0.08em;
             color: var(--accent-primary);
-            margin-bottom: 10px;
+            margin-bottom: 8px;
         }
 
         .cred-badge.award {
@@ -877,21 +863,26 @@
         }
 
         .cred-card h3 {
-            font-size: 1.05rem;
-            font-weight: 700;
-            margin-bottom: 6px;
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 5px;
         }
 
         .cred-meta {
-            font-size: 0.82rem;
+            font-size: 0.79rem;
             color: var(--text-faint);
             font-family: 'JetBrains Mono', monospace;
-            margin-bottom: 10px;
+            margin-bottom: 8px;
         }
 
         .cred-desc {
-            font-size: 0.88rem;
+            font-size: 0.87rem;
             color: var(--text-muted);
+            line-height: 1.62;
+        }
+
+        .cred-desc strong {
+            color: var(--text-secondary);
         }
 
         /* =========================================================
@@ -901,63 +892,62 @@
             background: var(--bg-surface);
             border: 1px solid var(--border-hairline);
             border-radius: var(--radius-lg);
-            padding: 48px 36px;
+            padding: 36px 32px;
             text-align: center;
-            box-shadow: var(--shadow-card);
         }
 
         .contact-panel h2 {
-            font-size: clamp(1.6rem, 3vw, 2.2rem);
-            margin-bottom: 12px;
+            font-size: clamp(1.35rem, 2.4vw, 1.75rem);
+            margin-bottom: 10px;
         }
 
         .contact-panel p {
-            max-width: 600px;
-            margin: 0 auto 30px;
+            max-width: 560px;
+            margin: 0 auto 24px;
             color: var(--text-muted);
-            font-size: 0.96rem;
+            font-size: 0.92rem;
         }
 
         .contact-grid {
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
-            gap: 12px;
+            gap: 10px;
         }
 
         .contact-link {
             display: inline-flex;
             align-items: center;
-            gap: 9px;
-            padding: 11px 20px;
+            gap: 8px;
+            padding: 9px 18px;
             border-radius: var(--radius-pill);
             background: var(--bg-elevated);
             border: 1px solid var(--border-hairline);
-            color: var(--text-primary);
-            font-size: 0.88rem;
+            color: var(--text-secondary);
+            font-size: 0.85rem;
             font-weight: 500;
             transition: all var(--transition);
         }
 
         .contact-link:hover {
-            border-color: var(--accent-primary);
-            color: var(--accent-primary);
-            transform: translateY(-2px);
+            border-color: var(--border-strong);
+            color: var(--text-primary);
+            background: var(--bg-surface-hover);
         }
 
         .contact-link svg {
-            width: 16px;
-            height: 16px;
+            width: 15px;
+            height: 15px;
             stroke: currentColor;
             fill: none;
-            stroke-width: 1.9;
+            stroke-width: 1.8;
         }
 
         footer {
-            padding: 32px 0 48px;
+            padding: 26px 0 40px;
             text-align: center;
             color: var(--text-faint);
-            font-size: 0.84rem;
+            font-size: 0.8rem;
         }
 
         /* =========================================================
@@ -965,8 +955,8 @@
         ========================================================= */
         .reveal {
             opacity: 0;
-            transform: translateY(18px);
-            transition: opacity 0.6s ease, transform 0.6s ease;
+            transform: translateY(14px);
+            transition: opacity 0.5s ease, transform 0.5s ease;
         }
 
         .reveal.visible {
@@ -980,7 +970,7 @@
         @media (max-width: 960px) {
             .hero-top {
                 grid-template-columns: 1fr;
-                gap: 32px;
+                gap: 24px;
             }
             .kpi-grid {
                 grid-template-columns: repeat(2, 1fr);
@@ -995,10 +985,10 @@
                 display: none;
             }
             .hero {
-                padding: 52px 0 44px;
+                padding: 32px 0 36px;
             }
             section.content-section {
-                padding: 56px 0;
+                padding: 44px 0;
             }
             .pillars-grid,
             .skills-grid,
@@ -1009,10 +999,10 @@
                 grid-column: span 1;
             }
             .exp-card {
-                padding: 22px 20px;
+                padding: 20px 18px;
             }
             .contact-panel {
-                padding: 34px 20px;
+                padding: 28px 18px;
             }
         }
 
@@ -1033,24 +1023,25 @@
                 --bg-base: #ffffff;
                 --bg-elevated: #ffffff;
                 --bg-surface: #ffffff;
-                --bg-subtle: #f8fafc;
-                --border-hairline: #cbd5e1;
-                --text-primary: #0f172a;
-                --text-secondary: #1e293b;
-                --text-muted: #334155;
-                --text-faint: #475569;
-                --accent-primary: #0369a1;
-                --accent-soft: #f0f9ff;
+                --bg-subtle: #f5f7fa;
+                --border-hairline: #d4dce6;
+                --text-primary: #1f2937;
+                --text-secondary: #374151;
+                --text-muted: #4b5563;
+                --text-faint: #6b7280;
+                --accent-primary: #2b5b84;
+                --accent-soft: #f0f5fa;
+                --accent-soft-border: #cbd8e6;
             }
 
             body {
                 background: #ffffff !important;
-                color: #0f172a !important;
-                font-size: 10pt;
+                color: #1f2937 !important;
+                font-size: 9.8pt;
                 line-height: 1.45;
             }
 
-            .bg-canvas, .bg-ambient, .site-header, .hero-cta-row, .availability-pill, .contact-panel, footer {
+            .site-header, .hero-cta-row, .contact-panel, footer {
                 display: none !important;
             }
 
@@ -1060,35 +1051,35 @@
             }
 
             .hero {
-                padding: 0 0 16px;
-                border-bottom: 1.5pt solid #0f172a;
+                padding: 0 0 14px;
+                border-bottom: 1.2pt solid #374151;
             }
 
             .hero-top {
-                grid-template-columns: 1.5fr 1fr;
-                gap: 20px;
+                grid-template-columns: 1.55fr 1fr;
+                gap: 18px;
             }
 
             .kpi-grid {
-                margin-top: 16px;
+                margin-top: 14px;
                 grid-template-columns: repeat(4, 1fr);
-                gap: 10px;
+                gap: 8px;
             }
 
             .kpi-card, .exp-card, .pillar-card, .skill-group, .cred-card, .exec-snapshot {
                 box-shadow: none !important;
                 break-inside: avoid;
                 page-break-inside: avoid;
-                padding: 13px;
+                padding: 12px;
             }
 
             section.content-section {
-                padding: 18px 0;
-                border-bottom: 1px solid #cbd5e1;
+                padding: 16px 0;
+                border-bottom: 1px solid #d4dce6;
             }
 
             .section-head {
-                margin-bottom: 14px;
+                margin-bottom: 12px;
             }
 
             .reveal {
@@ -1100,11 +1091,8 @@
 </head>
 <body>
 
-    <div class="bg-canvas" aria-hidden="true"></div>
-    <div class="bg-ambient" aria-hidden="true"></div>
-
     <!-- =========================================================
-         STICKY EXECUTIVE NAVIGATION
+         STICKY NAVIGATION
     ========================================================= -->
     <header class="site-header">
         <div class="container nav-inner">
@@ -1152,36 +1140,44 @@
 
     <main id="top">
         <!-- =========================================================
-             HERO SECTION
+             CONTENT-FORWARD HERO SECTION
         ========================================================= -->
         <section class="hero" id="overview">
             <div class="container">
                 <div class="hero-top">
                     <div>
-                        <div class="availability-pill">
-                            <span class="status-dot"></span>
-                            <span>Cloud Data Architecture &bull; Applied AI &bull; SRE</span>
+                        <div class="identity-bar">
+                            <h1>Vikram Dhanwani</h1>
+                            <span class="identity-sep">&bull;</span>
+                            <div class="hero-role">Cloud Data Architect, AI Solutions &amp; SRE</div>
                         </div>
-                        <h1>Vikram Dhanwani</h1>
-                        <div class="hero-role">Cloud Data Architect, AI Solutions &amp; Site Reliability Engineer</div>
+
+                        <p class="hero-headline">
+                            Architecting resilient Azure Lakehouse platforms, real-time Spark streaming pipelines, Agentic AI workflows, and Cloud FinOps governance at 10TB+ monthly scale.
+                        </p>
+
                         <p class="hero-summary">
-                            Enterprise Data Engineer and SRE with <strong>6+ years of experience</strong> architecting
-                            high-reliability Azure Lakehouse platforms, production <strong>Agentic AI</strong> workflows,
-                            containerized data applications, and Cloud FinOps governance at <strong>10TB+ monthly scale</strong>.
+                            <strong>6+ years of enterprise experience</strong> across global energy operations—combining
+                            Databricks &amp; Delta Lake engineering, real-time Event Hubs streaming, Azure AI Foundry &amp; Copilot Studio agents,
+                            Argo CD containerized applications, and SRE reliability practices to turn complex data systems into fast, auditable, cost-efficient platforms.
                         </p>
 
                         <div class="hero-cta-row">
-                            <a href="#contact" class="btn-primary-lg">
-                                <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-                                Get in Touch
+                            <a href="#experience" class="btn-primary-sm">
+                                <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                                View Key Achievements
                             </a>
-                            <a href="https://linkedin.com/in/vikram-dhanwani" target="_blank" rel="noopener noreferrer" class="btn-secondary-lg">
+                            <a href="https://linkedin.com/in/vikram-dhanwani" target="_blank" rel="noopener noreferrer" class="btn-secondary-sm">
                                 <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
                                 LinkedIn
                             </a>
-                            <a href="https://github.com/VickyDhanwani" target="_blank" rel="noopener noreferrer" class="btn-secondary-lg">
+                            <a href="https://github.com/VickyDhanwani" target="_blank" rel="noopener noreferrer" class="btn-secondary-sm">
                                 <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
                                 GitHub
+                            </a>
+                            <a href="#contact" class="btn-secondary-sm">
+                                <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                                Contact
                             </a>
                         </div>
 
@@ -1203,7 +1199,7 @@
 
                     <aside class="exec-snapshot" aria-label="Executive Credentials Snapshot">
                         <div class="snapshot-label">
-                            <span>Executive Snapshot</span>
+                            <span>Profile Summary</span>
                             <span class="mono">6+ YRS EXP</span>
                         </div>
                         <ul class="snapshot-list">
@@ -1213,7 +1209,7 @@
                                 </span>
                                 <div>
                                     <div class="snapshot-title">Data Engineer &bull; bp</div>
-                                    <div class="snapshot-sub">Azure Lakehouse, Agentic AI (Foundry / Copilot Studio) &amp; Argo CD</div>
+                                    <div class="snapshot-sub">Databricks Streaming, Agentic AI &amp; Argo CD Apps</div>
                                 </div>
                             </li>
                             <li class="snapshot-item">
@@ -1230,8 +1226,8 @@
                                     <svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
                                 </span>
                                 <div>
-                                    <div class="snapshot-title">Multi-Discipline Architecture</div>
-                                    <div class="snapshot-sub">Data Engineering + Applied AI + SRE &amp; Cloud FinOps</div>
+                                    <div class="snapshot-title">Core Focus Areas</div>
+                                    <div class="snapshot-sub">Data Engineering &bull; Applied AI &bull; SRE &amp; FinOps</div>
                                 </div>
                             </li>
                             <li class="snapshot-item">
@@ -1250,19 +1246,19 @@
                 <!-- Quantified Impact KPI Strip -->
                 <div class="kpi-grid">
                     <div class="kpi-card">
-                        <div class="kpi-value">10TB<span>+</span></div>
-                        <div class="kpi-label">Monthly Data Throughput</div>
-                        <div class="kpi-note">90+ legacy dataflows modernized to Delta Lake</div>
+                        <div class="kpi-value">1 hr <span>&rarr;</span> Secs</div>
+                        <div class="kpi-label">AI Inspection Analysis</div>
+                        <div class="kpi-note">Azure AI Foundry Opus 5.5 &amp; Copilot Studio agent</div>
                     </div>
                     <div class="kpi-card">
                         <div class="kpi-value"><span>$</span>580K<span>+</span></div>
                         <div class="kpi-label">Annualized Cloud Savings</div>
-                        <div class="kpi-note">Cumulative FinOps &amp; legacy decommissioning</div>
+                        <div class="kpi-note">Cumulative FinOps, rightsizing &amp; decommissioning</div>
                     </div>
                     <div class="kpi-card">
-                        <div class="kpi-value">1 hr <span>&rarr;</span> Secs</div>
-                        <div class="kpi-label">AI Inspection Analysis</div>
-                        <div class="kpi-note">Azure AI Foundry Opus 5.5 &amp; Copilot Studio</div>
+                        <div class="kpi-value">10TB<span>+</span></div>
+                        <div class="kpi-label">Monthly Data Throughput</div>
+                        <div class="kpi-note">Batch Delta Lake + 1TB/mo real-time Event Hubs</div>
                     </div>
                     <div class="kpi-card">
                         <div class="kpi-value">100 <span>hrs/mo</span></div>
@@ -1274,84 +1270,17 @@
         </section>
 
         <!-- =========================================================
-             CORE VALUE PILLARS
-        ========================================================= -->
-        <section class="content-section">
-            <div class="container">
-                <div class="section-head reveal">
-                    <div>
-                        <span class="section-kicker">01 // Strategic Value</span>
-                        <h2 class="section-title">Architectural Pillars</h2>
-                    </div>
-                    <p class="section-desc">
-                        Bridging enterprise data engineering with applied AI, production reliability, security governance, and cloud cost discipline.
-                    </p>
-                </div>
-
-                <div class="pillars-grid reveal">
-                    <article class="pillar-card">
-                        <div class="pillar-head">
-                            <span class="pillar-icon">
-                                <svg viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
-                            </span>
-                            <h3>Lakehouse &amp; Medallion Architecture</h3>
-                        </div>
-                        <p>
-                            Architects scalable Bronze/Silver/Gold data platforms on Azure Databricks, Delta Lake, ADLS Gen2, and Synapse with metadata-driven ingestion, multi-level filtered Delta querying, and idempotent upserts.
-                        </p>
-                    </article>
-
-                    <article class="pillar-card">
-                        <div class="pillar-head">
-                            <span class="pillar-icon">
-                                <svg viewBox="0 0 24 24"><path d="M12 2a4 4 0 0 1 4 4v2a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z"></path><path d="M16 14h2a4 4 0 0 1 4 4v2H2v-2a4 4 0 0 1 4-4h2"></path><circle cx="12" cy="14" r="2"></circle></svg>
-                            </span>
-                            <h3>Applied AI &amp; Containerized Apps</h3>
-                        </div>
-                        <p>
-                            Delivers production AI agents integrating Databricks, Dataverse, Azure AI Foundry (Opus 5.5), and Copilot Studio (OpenAI), alongside Argo CD containerized web apps for SharePoint document curation.
-                        </p>
-                    </article>
-
-                    <article class="pillar-card">
-                        <div class="pillar-head">
-                            <span class="pillar-icon">
-                                <svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
-                            </span>
-                            <h3>Site Reliability, Security &amp; Automation</h3>
-                        </div>
-                        <p>
-                            Embeds SLI/SLO frameworks (99.5% uptime, 83% MTTR reduction), passwordless Managed Identity across 200+ assets, 50+ YAML CI/CD pipelines, and ServiceNow automation saving 100 hrs/month.
-                        </p>
-                    </article>
-
-                    <article class="pillar-card">
-                        <div class="pillar-head">
-                            <span class="pillar-icon">
-                                <svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
-                            </span>
-                            <h3>Cloud FinOps &amp; Performance Engineering</h3>
-                        </div>
-                        <p>
-                            Drives measurable infrastructure efficiency via Databricks job auditing and cost optimization, capacity FinOps analytics, legacy AAS decommissioning, and warehouse tuning—delivering $580K+ annualized savings.
-                        </p>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- =========================================================
-             PROFESSIONAL EXPERIENCE
+             PROFESSIONAL EXPERIENCE (PROMOTED TO SECTION 01)
         ========================================================= -->
         <section class="content-section" id="experience">
             <div class="container">
                 <div class="section-head reveal">
                     <div>
-                        <span class="section-kicker">02 // Career Progression</span>
+                        <span class="section-kicker">01 // Career Impact &amp; Delivery</span>
                         <h2 class="section-title">Professional Experience</h2>
                     </div>
                     <p class="section-desc">
-                        Progressive ownership across global energy enterprises—evolving from DevOps automation to enterprise Lakehouse and Agentic AI architecture.
+                        End-to-end delivery across global energy enterprises—spanning real-time Lakehouse architecture, Agentic AI, containerized applications, and SRE reliability.
                     </p>
                 </div>
 
@@ -1374,6 +1303,10 @@
                                 Delivered an automated upsert ingestion solution from Azure Databricks to Microsoft Dataverse and built an enterprise AI agent integrating <strong>Azure AI Foundry (Opus 5.5)</strong> and <strong>Microsoft Copilot Studio (OpenAI)</strong>—compressing corrosion and inspection analysis from <span class="metric">1 hour &rarr; seconds</span> in structured format while eliminating human-in-the-loop inconsistency, Power BI report dependency, and manual reconciliation across <span class="metric">3 disparate sources</span>.
                             </li>
                             <li>
+                                <span class="bullet-lead">Real-Time Event Hubs Spark Streaming Pipeline:</span>
+                                Architected and deployed a real-time <strong>Azure Event Hubs</strong> ingestion pipeline using <strong>Apache Spark Structured Streaming</strong> in Azure Databricks to ingest and curate data asset parameter telemetry across <span class="metric">5 operational areas</span>, reliably processing <span class="metric">~1TB/month</span> of streaming data into curated Delta Lake tables.
+                            </li>
+                            <li>
                                 <span class="bullet-lead">Containerized Engineering Document Search &amp; Curation App:</span>
                                 Built and deployed a containerized web application via <strong>Argo CD</strong> to search, extract, and curate multi-document engineering data into hierarchical SharePoint folder/subfolder structures—optimizing Azure Blob Storage API call overhead and consolidating lookups into a single <span class="metric">7-level filtered</span> Databricks Delta Lake query.
                             </li>
@@ -1392,6 +1325,8 @@
                         </ul>
                         <div class="exp-stack">
                             <span class="stack-chip">Azure Databricks</span>
+                            <span class="stack-chip">Spark Structured Streaming</span>
+                            <span class="stack-chip">Azure Event Hubs</span>
                             <span class="stack-chip">Delta Lake</span>
                             <span class="stack-chip">Microsoft Dataverse</span>
                             <span class="stack-chip">Azure AI Foundry (Opus 5.5)</span>
@@ -1418,11 +1353,22 @@
                             <span class="exp-date">Nov 2023 &ndash; Sep 2025</span>
                         </div>
                         <ul class="exp-bullets">
-                            <li>Re-engineered <strong>90+ legacy Power BI dataflows</strong> into a resilient Azure Data Factory and Delta Lake architecture processing <span class="metric">10TB+ monthly</span>, reducing end-to-end pipeline latency by <span class="metric">30%</span>.</li>
-                            <li>Designed an enterprise Power BI Premium capacity utilization and FinOps analytics suite across 10 Premium workspaces, enabling data-driven rightsizing that saved <span class="metric">$12K/month</span> (<span class="metric">$144K/year</span>).</li>
-                            <li>Spearheaded zero-trust, passwordless authentication using <strong>Azure Managed Identity</strong> across <span class="metric">200+ data assets</span>, eliminating hardcoded credentials and manual secret rotation risks.</li>
-                            <li>Engineered automated Azure Logic Apps incident workflows and proactive refresh monitors, improving Power BI semantic model refresh reliability by <span class="metric">95%</span>.</li>
-                            <li>Established formal SLI/SLO error budgets and automated Dynatrace &amp; Azure Monitor alerting, slashing Mean Time to Recovery (MTTR) by <span class="metric">83%</span> (from 48 hours down to 8 hours) while sustaining <span class="metric">99.5% uptime</span>.</li>
+                            <li>
+                                <span class="bullet-lead">Enterprise Dataflow Modernization:</span>
+                                Re-engineered <strong>90+ legacy Power BI dataflows</strong> into a resilient Azure Data Factory and Delta Lake architecture processing <span class="metric">10TB+ monthly</span>, reducing end-to-end pipeline latency by <span class="metric">30%</span>.
+                            </li>
+                            <li>
+                                <span class="bullet-lead">Power BI Capacity FinOps Analytics:</span>
+                                Designed an enterprise capacity utilization analytics suite across 10 Premium workspaces, enabling data-driven rightsizing that saved <span class="metric">$12K/month</span> (<span class="metric">$144K/year</span>).
+                            </li>
+                            <li>
+                                <span class="bullet-lead">Zero-Trust Passwordless Security:</span>
+                                Spearheaded passwordless authentication using <strong>Azure Managed Identity</strong> across <span class="metric">200+ data assets</span>, eliminating hardcoded credentials and manual secret rotation risks.
+                            </li>
+                            <li>
+                                <span class="bullet-lead">Automated Refresh Reliability &amp; SRE Incident Response:</span>
+                                Engineered automated Azure Logic Apps incident workflows improving semantic model refresh reliability by <span class="metric">95%</span>, and established formal SLI/SLO alerting via Dynatrace &amp; Azure Monitor—slashing MTTR by <span class="metric">83%</span> (48h &rarr; 8h) while sustaining <span class="metric">99.5% uptime</span>.
+                            </li>
                         </ul>
                         <div class="exp-stack">
                             <span class="stack-chip">Azure Data Factory</span>
@@ -1449,11 +1395,22 @@
                             <span class="exp-date">Mar 2022 &ndash; Nov 2023</span>
                         </div>
                         <ul class="exp-bullets">
-                            <li>Led migration of enterprise analytical workloads to <strong>Azure Synapse Serverless SQL Pools</strong>, improving query throughput by <span class="metric">25%</span> and shifting compute to an elastic pay-per-query model.</li>
-                            <li>Orchestrated the phased decommissioning of <strong>5 legacy Azure Analysis Services (AAS)</strong> instances via workload consolidation, delivering <span class="metric">$20K/month</span> (<span class="metric">$240K/year</span>) in recurring infrastructure savings.</li>
-                            <li>Re-architected high-volume warehouse tables using hash distribution, partitioning, and indexing strategies—cutting heavy query execution times by <span class="metric">96%</span> (from 60 minutes to 2 minutes).</li>
-                            <li>Developed custom observability telemetry for Power BI Premium capacities, accelerating incident detection (MTTD) by <span class="metric">40%</span> and preventing downstream SLA breaches.</li>
-                            <li>Authored Disaster Recovery (DR) runbooks and conducted periodic failover validation drills across critical reporting workloads.</li>
+                            <li>
+                                <span class="bullet-lead">Synapse Serverless Migration:</span>
+                                Led migration of enterprise analytical workloads to <strong>Azure Synapse Serverless SQL Pools</strong>, improving query throughput by <span class="metric">25%</span> on an elastic pay-per-query compute model.
+                            </li>
+                            <li>
+                                <span class="bullet-lead">Legacy Infrastructure Decommissioning:</span>
+                                Orchestrated phased decommissioning of <strong>5 legacy Azure Analysis Services (AAS)</strong> instances via workload consolidation, delivering <span class="metric">$20K/month</span> (<span class="metric">$240K/year</span>) in recurring savings.
+                            </li>
+                            <li>
+                                <span class="bullet-lead">Warehouse Query Performance Engineering:</span>
+                                Re-architected high-volume warehouse tables using hash distribution, partitioning, and indexing strategies—cutting heavy query runtimes by <span class="metric">96%</span> (60 min &rarr; 2 min).
+                            </li>
+                            <li>
+                                <span class="bullet-lead">Proactive Capacity Telemetry &amp; DR Readiness:</span>
+                                Built custom Power BI Premium observability reducing incident detection time (MTTD) by <span class="metric">40%</span>, and authored Disaster Recovery runbooks validated through periodic failover drills.
+                            </li>
                         </ul>
                         <div class="exp-stack">
                             <span class="stack-chip">Synapse Serverless</span>
@@ -1478,10 +1435,18 @@
                             <span class="exp-date">Oct 2020 &ndash; Feb 2022</span>
                         </div>
                         <ul class="exp-bullets">
-                            <li>Implemented standardized, end-to-end <strong>Azure DevOps YAML CI/CD</strong> pipelines across <span class="metric">50+ data &amp; BI projects</span>, compressing release cycles from multi-day manual handoffs to automated, auditable hours.</li>
-                            <li>Migrated enterprise Power BI workloads from dedicated tiers to optimized Shared Capacities, generating <span class="metric">$200K/year</span> in direct licensing and cloud spend reductions.</li>
-                            <li>Hardened cloud data-plane security by enforcing least-privilege IAM, Azure RBAC policies, and automated access reviews across multi-stage environments.</li>
-                            <li>Automated operational maintenance, metadata audits, and data validation tasks using Python and PowerShell, reducing manual toil across engineering teams.</li>
+                            <li>
+                                <span class="bullet-lead">Enterprise CI/CD Standardization:</span>
+                                Implemented end-to-end <strong>Azure DevOps YAML CI/CD</strong> pipelines across <span class="metric">50+ data &amp; BI projects</span>, compressing deployment cycles from multi-day manual handoffs to automated hours.
+                            </li>
+                            <li>
+                                <span class="bullet-lead">Power BI Licensing &amp; Capacity Optimization:</span>
+                                Migrated enterprise Power BI workloads from dedicated tiers to optimized Shared Capacities, generating <span class="metric">$200K/year</span> in direct cloud and licensing savings.
+                            </li>
+                            <li>
+                                <span class="bullet-lead">Cloud Security Hardening &amp; Automation:</span>
+                                Enforced least-privilege IAM and Azure RBAC policies across multi-stage data environments and automated metadata audits and validation workflows using Python and PowerShell.
+                            </li>
                         </ul>
                         <div class="exp-stack">
                             <span class="stack-chip">Azure DevOps</span>
@@ -1497,29 +1462,83 @@
         </section>
 
         <!-- =========================================================
-             TECHNICAL CAPABILITIES MATRIX
+             ARCHITECTURAL PILLARS & TECHNICAL CAPABILITIES
         ========================================================= -->
         <section class="content-section" id="architecture">
             <div class="container">
                 <div class="section-head reveal">
                     <div>
-                        <span class="section-kicker">03 // Technical Architecture</span>
-                        <h2 class="section-title">Core Capabilities &amp; Stack</h2>
+                        <span class="section-kicker">02 // Technical Architecture</span>
+                        <h2 class="section-title">Capabilities &amp; Technology Stack</h2>
                     </div>
                     <p class="section-desc">
-                        End-to-end command of the Azure Data &amp; AI ecosystem, containerized GitOps deployment, and production SRE tooling.
+                        Core architectural domains paired with production Azure Data, Real-Time Streaming, Applied AI, GitOps, and SRE tooling.
                     </p>
                 </div>
 
+                <!-- Architectural Pillars -->
+                <div class="pillars-grid reveal">
+                    <article class="pillar-card">
+                        <div class="pillar-head">
+                            <span class="pillar-icon">
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                            </span>
+                            <h3>Lakehouse &amp; Real-Time Streaming</h3>
+                        </div>
+                        <p>
+                            Scalable Bronze/Silver/Gold data platforms on Azure Databricks, Delta Lake, ADLS Gen2, and Synapse featuring real-time Event Hubs Spark Structured Streaming (~1TB/month), multi-level filtered Delta queries, and idempotent upserts.
+                        </p>
+                    </article>
+
+                    <article class="pillar-card">
+                        <div class="pillar-head">
+                            <span class="pillar-icon">
+                                <svg viewBox="0 0 24 24"><path d="M12 2a4 4 0 0 1 4 4v2a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z"></path><path d="M16 14h2a4 4 0 0 1 4 4v2H2v-2a4 4 0 0 1 4-4h2"></path><circle cx="12" cy="14" r="2"></circle></svg>
+                            </span>
+                            <h3>Applied AI &amp; Containerized Apps</h3>
+                        </div>
+                        <p>
+                            Production AI agents bridging Databricks, Dataverse, Azure AI Foundry (Opus 5.5), and Copilot Studio (OpenAI), alongside Argo CD containerized web apps for automated SharePoint document curation.
+                        </p>
+                    </article>
+
+                    <article class="pillar-card">
+                        <div class="pillar-head">
+                            <span class="pillar-icon">
+                                <svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+                            </span>
+                            <h3>Site Reliability, Security &amp; Automation</h3>
+                        </div>
+                        <p>
+                            SLI/SLO error budgets (99.5% uptime, 83% MTTR reduction), passwordless Managed Identity across 200+ assets, 50+ YAML CI/CD pipelines, and ServiceNow automation saving 100 hrs/month.
+                        </p>
+                    </article>
+
+                    <article class="pillar-card">
+                        <div class="pillar-head">
+                            <span class="pillar-icon">
+                                <svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                            </span>
+                            <h3>Cloud FinOps &amp; Performance Engineering</h3>
+                        </div>
+                        <p>
+                            Databricks job auditing and compute optimization, Power BI capacity FinOps analytics, legacy AAS decommissioning, and warehouse distribution tuning—delivering $580K+ annualized savings.
+                        </p>
+                    </article>
+                </div>
+
+                <!-- Skills Matrix -->
                 <div class="skills-grid reveal">
                     <div class="skill-group">
                         <div class="skill-group-header">
-                            <h3>Data Engineering &amp; Lakehouse</h3>
-                            <span class="skill-count">10 SKILLS</span>
+                            <h3>Data Engineering &amp; Streaming Lakehouse</h3>
+                            <span class="skill-count">12 SKILLS</span>
                         </div>
                         <div class="tag-cloud">
                             <span class="skill-pill core">Azure Databricks</span>
                             <span class="skill-pill core">Delta Lake</span>
+                            <span class="skill-pill core">Spark Structured Streaming</span>
+                            <span class="skill-pill core">Azure Event Hubs</span>
                             <span class="skill-pill core">Azure Data Factory</span>
                             <span class="skill-pill core">Azure Synapse Analytics</span>
                             <span class="skill-pill">Microsoft Dataverse</span>
@@ -1533,7 +1552,7 @@
 
                     <div class="skill-group">
                         <div class="skill-group-header">
-                            <h3>Applied AI, Apps &amp; Enterprise Integrations</h3>
+                            <h3>Applied AI, Apps &amp; Integrations</h3>
                             <span class="skill-count">08 SKILLS</span>
                         </div>
                         <div class="tag-cloud">
@@ -1592,7 +1611,7 @@
             <div class="container">
                 <div class="section-head reveal">
                     <div>
-                        <span class="section-kicker">04 // Recognition &amp; Pedigree</span>
+                        <span class="section-kicker">03 // Recognition &amp; Pedigree</span>
                         <h2 class="section-title">Certifications, Awards &amp; Education</h2>
                     </div>
                     <p class="section-desc">
@@ -1601,7 +1620,6 @@
                 </div>
 
                 <div class="credentials-grid reveal">
-                    <!-- Certifications -->
                     <article class="cred-card">
                         <div>
                             <div class="cred-badge">Certification &bull; Microsoft</div>
@@ -1619,12 +1637,11 @@
                             <h3>Azure Administrator Associate</h3>
                             <div class="cred-meta">AZ-104 &bull; Verified Credential</div>
                             <p class="cred-desc">
-                                Deep operational command over Azure networking, storage, compute, identity governance, RBAC enforcement, and automated cloud monitoring.
+                                Operational command over Azure networking, storage, compute, identity governance, RBAC enforcement, and automated cloud monitoring.
                             </p>
                         </div>
                     </article>
 
-                    <!-- Awards -->
                     <article class="cred-card">
                         <div>
                             <div class="cred-badge award">Recognition &bull; 2x Recipient</div>
@@ -1647,14 +1664,13 @@
                         </div>
                     </article>
 
-                    <!-- Education -->
                     <article class="cred-card wide">
                         <div>
                             <div class="cred-badge edu">Education &bull; Engineering</div>
                             <h3>B.Tech in Information Technology</h3>
                             <div class="cred-meta">College of Engineering, Pune (COEP) &bull; 2016 &ndash; 2020 &bull; CGPA: 8.46 / 10</div>
                             <p class="cred-desc">
-                                Graduated with strong foundations in distributed systems, database internals, and software engineering.
+                                Strong academic foundation in distributed systems, database internals, and software engineering.
                                 <strong>Capstone Project:</strong> Built an NLP-driven Police Complaint Classifier achieving <strong>99.2% classification accuracy</strong> for automated incident routing.
                             </p>
                         </div>
@@ -1669,10 +1685,10 @@
         <section class="content-section" id="contact">
             <div class="container">
                 <div class="contact-panel reveal">
-                    <span class="section-kicker">05 // Connect</span>
+                    <span class="section-kicker">04 // Connect</span>
                     <h2>Let&rsquo;s Architect Something Resilient</h2>
                     <p>
-                        Open to strategic conversations around Cloud Data Architecture, Azure Databricks Lakehouse modernization, Agentic AI platforms, Cloud FinOps, and Site Reliability Engineering.
+                        Open to strategic conversations around Cloud Data Architecture, Azure Databricks Lakehouse &amp; Real-Time Streaming, Agentic AI platforms, Cloud FinOps, and Site Reliability Engineering.
                     </p>
                     <div class="contact-grid">
                         <a href="mailto:vickydhanwani11@gmail.com" class="contact-link">
@@ -1704,7 +1720,7 @@
     </footer>
 
     <script>
-        // 1. Theme Toggle (Dark / Light Executive Mode)
+        // 1. Theme Toggle (Low-Contrast Dark / Light Mode)
         const htmlEl = document.documentElement;
         const themeToggle = document.getElementById('theme-toggle');
         const themeLabel = document.getElementById('theme-label');
@@ -1745,7 +1761,7 @@
                         observer.unobserve(entry.target);
                     }
                 });
-            }, { threshold: 0.12 });
+            }, { threshold: 0.1 });
             revealEls.forEach((el) => observer.observe(el));
         } else {
             revealEls.forEach((el) => el.classList.add('visible'));
@@ -1758,7 +1774,7 @@
         window.addEventListener('scroll', () => {
             let current = 'overview';
             sections.forEach((sec) => {
-                if (window.scrollY >= sec.offsetTop - 160) {
+                if (window.scrollY >= sec.offsetTop - 150) {
                     current = sec.getAttribute('id');
                 }
             });
